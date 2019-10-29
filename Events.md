@@ -21,8 +21,8 @@ Input Plugin events:
 * combining event (reporting thread) - Is triggered when a result is received and needs to be combined with other results for the same time period.
 
 Output Plugin Events:
-* starting event - When the reporting thread first starts (On application launch). Is used to allocate storage used by the reporting thread.
+* starting event (reporting thread) - When the reporting thread first starts (On application launch). Is used to allocate storage used by the reporting thread.
 
-* result event - Is triggered when a result is received and is ready to be exported.
+* result event (reporting thread) - Is triggered when a result is received and is ready to be exported.
 
-* stopping event - When the reporting thread stops (only when the application stops). Is used to cleanup any allocated storage within the reporting thread.
+* stopping event (reporting thread) - When the reporting thread stops (only when the application stops). Is used to cleanup any allocated storage within the reporting thread.
