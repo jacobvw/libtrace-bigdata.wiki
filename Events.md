@@ -1,11 +1,16 @@
 Setup events (Input/Output Plguins):
 * config event - This is triggered before the packet processing and reporting threads are created. This is used parse any module configuration from the configuration file.  
-`int module_MODULENAME_config(yaml_parser_t *parser, yaml_event_t *event, int *level)`
+
+`int module_MODULENAME_config(yaml_parser_t *parser, yaml_event_t *event, int *level);`
 
 Input Plugin events:
 * starting event (packet processing threads) - This event is triggered when the application starts, is used to setup any packet processing thread storage for the plugin.
 
+`void *module_MODULENAME_starting(void *tls);`
+
 * packet event (packet processing thread) - This event is triggered when a packet is received. Any BPF filters applied by the plugin will also apply to the plugins packet event.
+
+`int module_MODULENAME_packet(libtrace_t *trace, libtrace_thread_t *thread, Flow *flow, libtrace_packet_t *packet, void *tls, void *mls);`
 
 * protocol event (packet processing thread) - Each protocol has its own event. A plugin may register for the HTTP protocol event in which would be notified when a HTTP packet is received.
 
