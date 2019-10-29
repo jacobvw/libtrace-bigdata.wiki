@@ -1,5 +1,6 @@
 Setup events (Input/Output Plguins):
 * config event - This is triggered before the packet processing and reporting threads are created. This is used parse any module configuration from the configuration file.
+`int module_MODULENAME_config(yaml_parser_t *parser, yaml_event_t *event, int *level)`
 
 Input Plugin events:
 * starting event (packet processing threads) - This event is triggered when the application starts, is used to setup any packet processing thread storage for the plugin.
