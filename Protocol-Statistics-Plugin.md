@@ -4,7 +4,7 @@ The protocol statistics plugin exports the following fields per protocol at peri
 * Number of incoming bytes
 * Number of outgoing bytes
 
-Configuration example
+Configuration example  
 `# protocol statistics module  
   protocol_statistics:  
     enabled: 1  
