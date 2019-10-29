@@ -1,7 +1,7 @@
 ... is a real time packet analysis application
 
 [Installation](https://github.com/jacobvw/libtrace-bigdata/wiki/Installation)  
-[Available events](#)
+[Available events](https://github.com/jacobvw/libtrace-bigdata/wiki/Events)
 
  **Available Input plugins**  
 [Protocol Statistics](https://github.com/jacobvw/libtrace-bigdata/wiki/Protocol-Statistics-Plugin)  
