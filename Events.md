@@ -1,5 +1,5 @@
 Setup events (Input/Output Plguins):
-* config event - This is triggered before the packet processing and reporting threads are created. This is used parse any module configuration from the configuration file.
+* config event - This is triggered before the packet processing and reporting threads are created. This is used parse any module configuration from the configuration file.  
 `int module_MODULENAME_config(yaml_parser_t *parser, yaml_event_t *event, int *level)`
 
 Input Plugin events:
