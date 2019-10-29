@@ -4,10 +4,10 @@
 
  **Available Input plugins**  
 [Protocol Statistics](https://github.com/jacobvw/libtrace-bigdata/wiki/Protocol-Statistics-Plugin)  
-[DNS](https://github.com/jacobvw/libtrace-bigdata/wiki/DNS-Plugin)
+[DNS](https://github.com/jacobvw/libtrace-bigdata/wiki/DNS-Plugin)  
 [Creating Input Plugins](#)
 
 **Available Output plugins**  
 [InfluxDB](https://github.com/jacobvw/libtrace-bigdata/wiki/InfluxDB-Plugin)  
-[Kafka](https://github.com/jacobvw/libtrace-bigdata/wiki/Kafka-Plugin)
+[Kafka](https://github.com/jacobvw/libtrace-bigdata/wiki/Kafka-Plugin)  
 [Creating Output Plugins](#)
