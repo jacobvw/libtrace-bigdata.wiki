@@ -1,7 +1,7 @@
-Setup events:
+Setup events (Input/Output Plguins):
 * config event - This is triggered before the packet processing and reporting threads are created. This is used parse any module configuration from the configuration file.
 
-Packet processing events:
+Input Plugin events:
 * starting event - When the packet processing thread events start, each thread will trigger this event. This is used to setup any packet processing thread storage for the module.
 
 * packet event - This event is triggered when a packet is received. Any BPF filters applied by the module will also apply to the modules packet event.
@@ -18,10 +18,10 @@ Packet processing events:
 
 * clear event - Is used to clear any results stored within the plugin. This is triggered when the output for a periodic interval needs to be aligned to the nearest whole value
 
-Reporting events:
-* starting event - When the reporting thread first starts (On application launch). Is used to allocate storage used by the reporting thread.
-
 * combining event - Is triggered when a result is received and needs to be combined with other results for the same time period.
+
+Output Plugin Events:
+* starting event - When the reporting thread first starts (On application launch). Is used to allocate storage used by the reporting thread.
 
 * result event - Is triggered when a result is received and is ready to be exported.
 
