@@ -1,4 +1,4 @@
-The protocol statistics plugin exports the following fields per protocol at periodic intervals
+The protocol statistics plugin exports the following fields per protocol at periodic intervals as defined by its configuration shown below
 * protocol - Protocol that applies to the result
 * in_packets - Number of incoming packets seen
 * out_packets - Number of outgoing packets seen
