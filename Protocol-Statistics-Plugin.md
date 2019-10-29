@@ -11,7 +11,8 @@ The protocol statistics plugin exports the following fields per protocol at peri
 * count_flows - Number of active flows
 
 Configuration example:  
-# protocol statistics module  
+
+`# protocol statistics module
   protocol_statistics:  
     enabled: 1  
     # how often to output results in seconds  
@@ -21,3 +22,4 @@ Configuration example:
       - packet_count  
       - flow_count  
       - ip_count  
+`
