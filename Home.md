@@ -11,4 +11,4 @@
 **Available Output plugins**  
 [InfluxDB](https://github.com/jacobvw/libtrace-bigdata/wiki/InfluxDB-Plugin)  
 [Kafka](https://github.com/jacobvw/libtrace-bigdata/wiki/Kafka-Plugin)  
-[Creating Output Plugins](#)
+[Creating Output Plugins](https://github.com/jacobvw/libtrace-bigdata/wiki/Creating-Output-Plugins)
