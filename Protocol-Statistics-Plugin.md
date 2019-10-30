@@ -10,6 +10,8 @@ The protocol statistics plugin exports the following fields per protocol at peri
 * count_idst_ips - Number of unique internal destination IPs seen
 * count_flows - Number of active flows
 
+Refer to [Libprotoident](https://github.com/wanduow/libprotoident/wiki) for a list of supported protocols.
+
 Configuration example:  
 
 protocol_statistics:  
