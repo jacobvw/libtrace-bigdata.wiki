@@ -1,6 +1,6 @@
 Plugins are used to extend the functionality of the application by allowing developers to implement support for additional protocols/metrics or additional output support for result storage. 
 
-There are a range of events that a plugin can subscribe to in order to archieve this and are outlined in the events section found [here](https://github.com/jacobvw/libtrace-bigdata/wiki/Events).
+There are a range of events that a plugin can subscribe to in order to archive this and are outlined further in the events section found [here](https://github.com/jacobvw/libtrace-bigdata/wiki/Events).
 
 ## Writing Input Plugins
 
