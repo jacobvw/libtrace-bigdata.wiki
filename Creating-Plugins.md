@@ -6,7 +6,7 @@ There are a range of events that a plugin can subscribe to in order to archive t
 
 Input plugins are used to implement the packet analysis and measurement logic into the system.
 
-An example input plugin template is available [here](https://github.com/jacobvw/libtrace-bigdata/blob/master/examples/input_pluggin.cc). Alternatively refer to the currently available input plugins. 
+An example input plugin template is available [here](https://github.com/jacobvw/libtrace-bigdata/blob/master/examples/input_plugin.cc). Alternatively refer to the currently available input plugins. 
 
 ## Writing Output Plugins
 Ouput plugins are used to export the results generated from input plugins into third-party application in order to perform analytics and/or visualizations with.
