@@ -1,9 +1,9 @@
-Setup events (Input/Output Plguins):
+## Setup events (Input/Output Plugins):
 * config event - This is triggered before the packet processing and reporting threads are created. This is used parse any module configuration from the configuration file.  
 
 `int module_MODULENAME_config(yaml_parser_t *parser, yaml_event_t *event, int *level);`
 
-Input Plugin events:
+## Input Plugin events:
 * starting event (packet processing threads) - This event is triggered when the application starts, is used to setup any packet processing thread storage for the plugin.
 
 `void *module_MODULENAME_starting(void *tls);`
@@ -14,41 +14,41 @@ Input Plugin events:
 
 * protocol event (packet processing thread) - Each protocol has its own event. A plugin may register for the HTTP protocol event in which would be notified when a HTTP packet is received.
 
-`int module_MODULENAME_PROTOCOL (libtrace_t *trace, libtrace_thread_t *thread, Flow *flow, libtrace_packet_t *packet, void *tls, void *mls);`
+`int module_MODULENAME_PROTOCOL(libtrace_t *trace, libtrace_thread_t *thread, Flow *flow, libtrace_packet_t *packet, void *tls, void *mls);`
 
 * stopping event (packet processing threads) - Is triggered when the packet processing threads stop (only when the application stops). This is used to cleanup any allocated storage or flush any remaining results before the application stops.
 
-`int module_MODULENAME_stopping (void *tls, void *mls);`
+`int module_MODULENAME_stopping(void *tls, void *mls);`
 
 * tick event (packet processing threads) - Is triggered at a regular time interval set by each plugin. This is used to export results at regular time intervals.
 
-`int module_MODULENAME_tick (libtrace_t *trace, libtrace_thread_t *thread, void *tls, void *mls, uint64_t tick);`
+`int module_MODULENAME_tick(libtrace_t *trace, libtrace_thread_t *thread, void *tls, void *mls, uint64_t tick);`
 
 * flow start event (packet processing thread) - Is triggered when the first packet is seen for a new flow.
 
-`int module_MODULENAME_flowstart (bd_flow_record_t *flow_record);`
+`int module_MODULENAME_flowstart(bd_flow_record_t *flow_record);`
 
 * flow end event (packet processing thread) - Is triggered when a flow has not received any packets within a timeout period, the flow is assumed to have ended.
 
-`int module_MODULENAME_flowend (bd_flow_record_t *flow_record);`
+`int module_MODULENAME_flowend(bd_flow_record_t *flow_record);`
 
 * clear event (packet processing threads) - Is used to clear any results stored within the plugin. This is triggered when the output for a periodic interval needs to be aligned to the nearest absolute interval
 
-`int module_MODULENAME_clear (void *mls);`
+`int module_MODULENAME_clear(void *mls);`
 
 * combining event (reporting thread) - Is triggered when a result is received and needs to be combined with other results for the same time period.
 
-`int module_MODULENAME_combine (bd_bigdata_t *bigdata, void *mls, uint64_t tick, void *result);`
+`int module_MODULENAME_combine(bd_bigdata_t *bigdata, void *mls, uint64_t tick, void *result);`
 
-Output Plugin Events:
+## Output Plugin Events:
 * starting event (reporting thread) - When the reporting thread first starts (On application launch). Is used to allocate storage used by the reporting thread.
 
-`void *module_MODULENAME_reporter_starting (void *tls);`
+`void *module_MODULENAME_reporter_starting(void *tls);`
 
 * result event (reporting thread) - Is triggered when a result is received and is ready to be exported.
 
-` int module_MODULENAME_reporter_result ((bd_bigdata_t *bigdata, void *mls, bd_result_set *result);`
+` int module_MODULENAME_reporter_result(bd_bigdata_t *bigdata, void *mls, bd_result_set *result);`
 
 * stopping event (reporting thread) - When the reporting thread stops (only when the application stops). Is used to cleanup any allocated storage within the reporting thread.
 
-`int module_MODULENAME_reporter_stopping (void *tls, void *mls);`
+`int module_MODULENAME_reporter_stopping(void *tls, void *mls);`
