@@ -14,6 +14,5 @@
 [Kafka](https://github.com/jacobvw/libtrace-bigdata/wiki/Kafka-Plugin)  
 
 ## Developer documentation
-[Creating Input Plugins](https://github.com/jacobvw/libtrace-bigdata/wiki/Creating-Input-Plugins)  
-[Creating Output Plugins](https://github.com/jacobvw/libtrace-bigdata/wiki/Creating-Output-Plugins)   
+[Creating Plugins](https://github.com/jacobvw/libtrace-bigdata/wiki/Creating-Plugins)  
 [Available events](https://github.com/jacobvw/libtrace-bigdata/wiki/Events)
