@@ -3,7 +3,7 @@
 
 `int module_MODULENAME_config(yaml_parser_t *parser, yaml_event_t *event, int *level);`
 
-## Input Plugin events:
+## Packet processing thread events:
 * starting event (packet processing threads) - This event is triggered when the application starts, is used to setup any packet processing thread storage for the plugin.
 
 `void *module_MODULENAME_starting(void *tls);`
@@ -36,14 +36,14 @@
 
 `int module_MODULENAME_clear(void *mls);`
 
-* combining event (reporting thread) - Is triggered when a result is received and needs to be combined with other results for the same time period.
-
-`int module_MODULENAME_combine(bd_bigdata_t *bigdata, void *mls, uint64_t tick, void *result);`
-
-## Output Plugin Events:
+## Reporting thread events:
 * starting event (reporting thread) - When the reporting thread first starts (On application launch). Is used to allocate storage used by the reporting thread.
 
 `void *module_MODULENAME_reporter_starting(void *tls);`
+
+* combining event (reporting thread) - Is triggered when a result is received and needs to be combined with other results for the same time period.
+
+`int module_MODULENAME_combine(bd_bigdata_t *bigdata, void *mls, uint64_t tick, void *result);`
 
 * result event (reporting thread) - Is triggered when a result is received and is ready to be exported.
 
