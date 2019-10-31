@@ -1,1 +1,1 @@
-placeholder
+A sample configuration file is provided inside the example directory or [here](https://github.com/jacobvw/libtrace-bigdata/blob/master/examples/config.yaml)
