@@ -10,11 +10,11 @@
 
 * packet event (packet processing thread) - This event is triggered when a packet is received. Any BPF filters applied by the plugin will also apply to the plugins packet event.
 
-`int module_MODULENAME_packet(libtrace_t *trace, libtrace_thread_t *thread, Flow *flow, libtrace_packet_t *packet, void *tls, void *mls);`
+`int module_MODULENAME_packet(bd_bigdata_t *bigdata, void *mls);`
 
 * protocol event (packet processing thread) - Each protocol has its own event. A plugin may register for the HTTP protocol event in which would be notified when a HTTP packet is received.
 
-`int module_MODULENAME_PROTOCOL(libtrace_t *trace, libtrace_thread_t *thread, Flow *flow, libtrace_packet_t *packet, void *tls, void *mls);`
+`int module_MODULENAME_PROTOCOL(bd_bigdata_t *bigdata, void *mls);`
 
 * stopping event (packet processing threads) - Is triggered when the packet processing threads stop (only when the application stops). This is used to cleanup any allocated storage or flush any remaining results before the application stops.
 
@@ -22,7 +22,7 @@
 
 * tick event (packet processing threads) - Is triggered at a regular time interval set by each plugin. This is used to export results at regular time intervals.
 
-`int module_MODULENAME_tick(libtrace_t *trace, libtrace_thread_t *thread, void *tls, void *mls, uint64_t tick);`
+`int module_MODULENAME_tick(bd_bigdata_t *bigdata, void *mls, uint64_t tick);`
 
 * flow start event (packet processing thread) - Is triggered when the first packet is seen for a new flow.
 
