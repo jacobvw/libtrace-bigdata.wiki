@@ -21,4 +21,4 @@ The following sequence of commands will install libtrace-bigdata on most systems
     make install
 ```
 
-This will install libtrace-bigdata to /usr/local/bin
+This will install libtrace-bigdata binary to /usr/local/bin/bigdata and the configuration file to /usr/local/etc/bigdata/config.yaml
