@@ -25,3 +25,13 @@ The DNS plugin captures the DNS request/response packets and exports the followi
 * additional
   * additional#
   * additional#_type
+
+Configuration example:  
+```
+dns:
+    enabled: 0
+    # timeout to flush old requests that have not received a response
+    timeout_request: 20
+    # how often to check for timed out requests with no response
+    timeout_check: 20
+```
