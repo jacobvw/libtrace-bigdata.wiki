@@ -16,6 +16,10 @@
 
 `int module_MODULENAME_PROTOCOL(bd_bigdata_t *bigdata, void *mls);`
 
+* protocol updated event (packet processing thread) - When the determined protocol associated with a flow has changed this event is trigged.
+
+`int module_MODULENAME_protocol_updated(bd_bigdata_t *bigdata, void *mls, lpi_protocol_t old_protocol,lpi_protocol_t new_protocol);`
+
 * stopping event (packet processing threads) - Is triggered when the packet processing threads stop (only when the application stops). This is used to cleanup any allocated storage or flush any remaining results before the application stops.
 
 `int module_MODULENAME_stopping(void *tls, void *mls);`
