@@ -14,13 +14,15 @@ The protocol statistics plugin exports the following fields per protocol at peri
 Refer to [Libprotoident](https://github.com/wanduow/libprotoident/wiki) for a list of supported protocols.
 
 Configuration example:  
-
-protocol_statistics:  
-&nbsp;&nbsp;enabled: 1  
-&nbsp;&nbsp;# how often to output results in seconds  
-&nbsp;&nbsp;output_interval: 60  
-&nbsp;&nbsp;metrics:  
-&nbsp;&nbsp;&nbsp;&nbsp;- byte_count  
-&nbsp;&nbsp;&nbsp;&nbsp;- packet_count  
-&nbsp;&nbsp;&nbsp;&nbsp;- flow_count  
-&nbsp;&nbsp;&nbsp;&nbsp;- ip_count  
+```
+# protocol statistics module
+  protocol_statistics:
+    enabled: 0
+    # how often to output results in seconds
+    output_interval: 60
+    metrics:
+      - byte_count
+      - packet_count
+      - flow_count
+      - ip_count
+```
