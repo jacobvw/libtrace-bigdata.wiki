@@ -26,11 +26,11 @@
 
 * flow start event (packet processing thread) - Is triggered when the first packet is seen for a new flow.
 
-`int module_MODULENAME_flowstart(bd_flow_record_t *flow_record);`
+`int module_MODULENAME_flowstart(bd_bigdata_t *bigdata, void *mls, bd_flow_record_t *flow_record);`
 
 * flow end event (packet processing thread) - Is triggered when a flow has not received any packets within a timeout period, the flow is assumed to have ended.
 
-`int module_MODULENAME_flowend(bd_flow_record_t *flow_record);`
+`int module_MODULENAME_flowend(bd_bigdata_t *bigdata, void *mls, bd_flow_record_t *flow_record);`
 
 * clear event (packet processing threads) - Is used to clear any results stored within the plugin. This is triggered when the output for a periodic interval needs to be aligned to the nearest absolute interval
 
