@@ -12,16 +12,16 @@ The DNS plugin captures the DNS request/response packets and exports the followi
 * recursion_desired - Is recursion desired
 * recursion_available - Is recursive available
 * response_code
-* opcode  
-[ questions (# replaced with the question number)
-  * question# - the question asked 
-  * question#_type - Type of question asked, i.e. A, CNAME etc.  
-]  
-[ answers
+* opcode
+* questions (# replaced with the question/answer/nameserver/additional number). 
+  * question#
+  * question#_type
+* answers
   * answer#
   * answer#_type  
-]  
-[ nameservers
+* nameservers
   * nameserver#
   * nameserver#_type
-]
+* additional
+  * additional#
+  * additional#_type
