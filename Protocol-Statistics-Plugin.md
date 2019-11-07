@@ -26,3 +26,4 @@ Configuration example:
       - flow_count
       - ip_count
 ```
+A sample grafana dashboard for this plugin is available [here](https://github.com/jacobvw/libtrace-bigdata/blob/master/sample-dashboards/grafana-protocol-statistics.json)
