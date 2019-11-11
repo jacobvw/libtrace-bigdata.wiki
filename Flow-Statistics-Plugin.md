@@ -12,7 +12,7 @@ The Flow statistics plugin exports flow information for each protocol defined in
 * in_bytes
 * out_bytes
 
-Configuration Example:
+## Configuration Example:
 ```
   # flow statistics
   flow_statistics:
@@ -26,7 +26,7 @@ Configuration Example:
       - SSH
       - HTTPS
 ```
-
+## Example Results
 The following shows an example series of results generated if the flow statistics plugin is set to monitor the SSH protocol and a single SSH flow is seen.
 When the flow starts a result is generated with the "flow_start" type such as:
 ```
