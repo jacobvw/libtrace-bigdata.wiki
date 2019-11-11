@@ -1,6 +1,6 @@
 The kafka output plugin sends the generated results to a Kafka
 
-## Example configuration:
+## Example configuration
 ```
 kafka:
     enabled: 0
