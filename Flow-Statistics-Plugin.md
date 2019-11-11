@@ -12,7 +12,7 @@ The Flow statistics plugin exports flow information for each protocol defined in
 * in_bytes
 * out_bytes
 
-## Configuration Example:
+## Configuration Example
 ```
   # flow statistics
   flow_statistics:
