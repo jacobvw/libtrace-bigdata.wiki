@@ -1,4 +1,4 @@
-... is a real time packet analysis application
+Libtrace bigdata is a real time packet analysis application
 
 ## User documentation
 [Installation](https://github.com/jacobvw/libtrace-bigdata/wiki/Installation)  
