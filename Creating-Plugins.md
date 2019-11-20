@@ -13,7 +13,7 @@ Ouput plugins are used to export the results generated from input plugins into t
 
 An example output plugin template is available [here](https://github.com/jacobvw/libtrace-bigdata/blob/master/examples/output_plugin.cc). Alternatively refer to the currently available output plugins. 
 
-## Running Your Plugin
+## Compiling Your Plugin
 Once your plugin is ready to be compiled you can include your plugin with libtrace-bigdata by performing the following:
 
 1. Move the plugin file(s) into the lib directory
