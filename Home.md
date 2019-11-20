@@ -17,4 +17,3 @@ Libtrace bigdata is a real time packet analysis application
 ## Developer documentation
 [Creating Plugins](https://github.com/jacobvw/libtrace-bigdata/wiki/Creating-Plugins)  
 [Available Events](https://github.com/jacobvw/libtrace-bigdata/wiki/Events)   
-[Application Architecture](https://github.com/jacobvw/libtrace-bigdata/wiki/Application-Architecture)
