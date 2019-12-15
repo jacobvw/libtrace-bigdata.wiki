@@ -1,7 +1,8 @@
 The DNS plugin captures the DNS request/response packets and exports the following fields from the DNS response packet:
-* src_ip - source IP from the original request packet
-* dst_ip - destination IP from the original request packet
-* protocol - Protocol for the packet, i.e. TCP/UDP
+* source_ip - source IP from the original request packet
+* destination_ip - destination IP from the original request packet
+* protocol - Protocol for the packet, i.e. TCP or UDP
+* ethertype - Ethertype for the packet, i.e. IPv4 or IPv6
 * question_count - number of questions asked
 * answer_count - Number of answer records returned
 * nameserver_count - Number of nameserver/authority records returned
