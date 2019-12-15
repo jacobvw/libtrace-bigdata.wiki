@@ -1,5 +1,6 @@
 The maxmind filter plugin inserts geographic information from each IP address found within a generated result. 
 
+## Configuration example:
 ```
   # The maxmind plugin will insert latitude and longitude coordinates for each
   # IP address inserted into a result set.
