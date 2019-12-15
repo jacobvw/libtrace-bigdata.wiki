@@ -1,4 +1,4 @@
-The Flow statistics plugin exports flow information for each protocol defined in its configuration. The flowing fields are exported:
+The Flow statistics plugin exports flow information for each protocol defined in its configuration. The following fields are exported:
 * flow_id - Unique flow_id for the flow
 * protocol - libprotoident protocol for the flow
 * category - libprotoident category for the flow
