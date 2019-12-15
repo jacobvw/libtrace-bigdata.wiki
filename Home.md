@@ -5,15 +5,15 @@ Libtrace bigdata is a real time packet analysis application
 [Configuration](https://github.com/jacobvw/libtrace-bigdata/wiki/Configuration) 
 
 
- **Available Input plugins**  
+ **Input plugins**  
 [Protocol Statistics](https://github.com/jacobvw/libtrace-bigdata/wiki/Protocol-Statistics-Plugin)  
 [DNS](https://github.com/jacobvw/libtrace-bigdata/wiki/DNS-Plugin)  
 [Flow Statistics](https://github.com/jacobvw/libtrace-bigdata/wiki/Flow-Statistics-Plugin) 
 
- **Available filter plugins**   
-[Maxmind](#)  
+ **Filter plugins**   
+[Maxmind](https://github.com/jacobvw/libtrace-bigdata/wiki/Maxmind-Plugin)  
 
-**Available Output plugins**  
+**Output plugins**  
 [InfluxDB](https://github.com/jacobvw/libtrace-bigdata/wiki/InfluxDB-Plugin)  
 [Kafka](https://github.com/jacobvw/libtrace-bigdata/wiki/Kafka-Plugin)  
 
