@@ -16,6 +16,7 @@ Libtrace bigdata is a real time packet analysis application
 **Output plugins**  
 [InfluxDB](https://github.com/jacobvw/libtrace-bigdata/wiki/InfluxDB-Plugin)  
 [Kafka](https://github.com/jacobvw/libtrace-bigdata/wiki/Kafka-Plugin)  
+[Elasticsearch](https://github.com/jacobvw/libtrace-bigdata/wiki/Elasticsearch-Plugin)
 
 ## Developer documentation
 [Creating Plugins](https://github.com/jacobvw/libtrace-bigdata/wiki/Creating-Plugins)  
