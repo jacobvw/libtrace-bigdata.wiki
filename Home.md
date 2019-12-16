@@ -1,10 +1,9 @@
-Libtrace bigdata is a real time packet analysis application
-
+Libtrace bigdata is a real time packet analysis application which can export results to storage or streaming applications such as InfluxDB, Kafka and Elasticsearch. Libtrace bigdata comes with a range of pre-built input plugins, filter plugins and output plugins.    
+ 
 ## User documentation
 [Installation](https://github.com/jacobvw/libtrace-bigdata/wiki/Installation)  
 [Configuration](https://github.com/jacobvw/libtrace-bigdata/wiki/Configuration) 
-
-
+   
  **Input plugins**  
 [Protocol Statistics](https://github.com/jacobvw/libtrace-bigdata/wiki/Protocol-Statistics-Plugin)  
 [DNS](https://github.com/jacobvw/libtrace-bigdata/wiki/DNS-Plugin)  
