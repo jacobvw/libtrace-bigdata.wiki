@@ -1,4 +1,5 @@
-The protocol statistics plugin exports the following fields per protocol at periodic intervals as defined by its configuration
+The protocol statistics plugin measures the number of bytes, packets and unique flows that are detected for each of the supported application level protocols. At periodic intervals as defined in the configuration file for this plugin, results are exported for each protocol with the following fields:
+
 * protocol - Protocol that applies to the result
 * in_packets - Number of incoming packets seen
 * out_packets - Number of outgoing packets seen
