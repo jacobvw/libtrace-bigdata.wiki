@@ -1,4 +1,6 @@
-Libtrace bigdata is a real time passive packet analysis application which can be used to perform network level performance monitoring of your applications. Libtrace bigdata will group individual packet together into a flow and automatically determine the protocol for that flow. Generated results can be exported to a range of data storage or streaming applications such as InfluxDB, Kafka and Elasticsearch. Libtrace bigdata comes with a range of pre-built input plugins, filtering plugins and output plugins which will satisfy most users needs. Libtrace bigdata is a event driven application and provides an extensive API for custom plugin development. 
+Libtrace bigdata is a real time passive packet analysis application which can be used to perform network level performance monitoring of your applications. 
+Libtrace bigdata will group individual packet together into a flow and automatically determine the protocol for that flow. Generated results can be exported to a range of data storage or streaming applications such as InfluxDB, Kafka and Elasticsearch. 
+Libtrace bigdata comes with a range of pre-built input plugins, filtering plugins and output plugins which will satisfy most users needs. Libtrace bigdata is a event driven application and provides an extensive API for custom plugin development. 
  
 ## User documentation
 [Installation](https://github.com/jacobvw/libtrace-bigdata/wiki/Installation)  
