@@ -7,7 +7,8 @@ Libtrace bigdata is a real time packet analysis application which can export res
  **Input plugins**  
 [Protocol Statistics](https://github.com/jacobvw/libtrace-bigdata/wiki/Protocol-Statistics-Plugin)  
 [DNS](https://github.com/jacobvw/libtrace-bigdata/wiki/DNS-Plugin)  
-[Flow Statistics](https://github.com/jacobvw/libtrace-bigdata/wiki/Flow-Statistics-Plugin) 
+[Flow Statistics](https://github.com/jacobvw/libtrace-bigdata/wiki/Flow-Statistics-Plugin)   
+[BGP](https://github.com/jacobvw/libtrace-bigdata/wiki/bgp-plugin)   
 
  **Filter plugins**   
 [Maxmind](https://github.com/jacobvw/libtrace-bigdata/wiki/Maxmind-Plugin)  
