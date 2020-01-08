@@ -1,9 +1,6 @@
 The BGP plugin monitors BGP sessions and generates results when; new sessions are detected, session timeouts are detected and when sessions are closed.
 
-
 A session_start result is generated when a new BGP session is started and both parties have sent a BGP open message.
-
-A session_heartbeat result is generated when a keepalive message is received.
 
 A session_timeout result is generated when no BGP keepalive or update messages have been seen for the hold times set within the BGP open message.
 
