@@ -9,7 +9,7 @@ Libtrace bigdata comes with a range of pre-built input plugins, filtering plugin
  **Input plugins**  
 [Protocol Statistics](https://github.com/jacobvw/libtrace-bigdata/wiki/Protocol-Statistics-Plugin)  
 [DNS](https://github.com/jacobvw/libtrace-bigdata/wiki/DNS-Plugin)  
-[Flow Statistics](https://github.com/jacobvw/libtrace-bigdata/wiki/Flow-Statistics-Plugin) 
+[Flow Statistics](https://github.com/jacobvw/libtrace-bigdata/wiki/Flow-Statistics-Plugin)   
 [HTTP](https://github.com/jacobvw/libtrace-bigdata/wiki/http-plugin)   
 [BGP](https://github.com/jacobvw/libtrace-bigdata/wiki/bgp-plugin)   
 
