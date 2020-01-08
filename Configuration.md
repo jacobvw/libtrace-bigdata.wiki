@@ -13,8 +13,8 @@ If the number of packet processing threads is greater than 1 and the capturing i
 The method to use to determine a packets direction
 * DIR_METHOD_TRACE - use the built-in libtrace trace_get_direction method. (Useful for monitoring a single host)
 * DIR_METHOD_PORT - Guess the direction based on server/client ports.
-* DIR_METHOD_NETWORK - Use prefix/s defined in local_networks. (Useful when the capture point is on the edge of a network with known internal prefix/s)
+* DIR_METHOD_NETWORK - Use prefix/s defined in local_networks. (Useful when the capture point is on the edge of a network with known internal/local prefix/s)
 ### local_networks
-The local networks 
+The local networks in CIDR format IPv4 and IPv6 supported
 ### debug
 Debug level 0-3
