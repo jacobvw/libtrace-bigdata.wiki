@@ -26,3 +26,14 @@ source_ip_country
       - city
       - country
 ```
+## Configuration options
+### enabled
+Used to enabled or disable the maxmind plugin (0 disabled, 1 enabled) 
+### database
+The location of the maxmind database to query for geolocation information. Freely available databases can be obtained from https://dev.maxmind.com/geoip/geoip2/geolite2/
+### metrics
+The metrics to generate:
+* coordinates - latitude and longitude.
+* geohash - the geohash code for the IP.
+* city - the city the IP address belongs to.
+* country - the country the IP address belongs to.
