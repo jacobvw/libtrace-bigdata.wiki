@@ -1,6 +1,6 @@
 Plugins are used to extend the functionality of the application by allowing developers to implement support for additional protocols/metrics or additional output support for result storage. 
 
-There are a range of events that a plugin may subscribe to in order to achieve this. These are outlined further in the events section found [here](https://github.com/jacobvw/libtrace-bigdata/wiki/Events).
+In order to successfully create plugins you need to have a good understanding of how the application manages threads. The application consists of 3 types of threads, these threads are defined as "the setup thread", "the packet processing thread/s" and "the reporting thread". Note. Only a single setup and reporting thread exists, however multiple packet processing threads may exist. Each of these threads are response for running a subset of the available events which can be found [here](https://github.com/jacobvw/libtrace-bigdata/wiki/Events). 
 
 ## Writing Input Plugins
 
