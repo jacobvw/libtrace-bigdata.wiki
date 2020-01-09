@@ -27,7 +27,7 @@ The DNS plugin captures the DNS request/response packets and exports the followi
   * additional#
   * additional#_type
 
-Configuration example:  
+## Configuration Example:  
 ```
 dns:
     enabled: 0
