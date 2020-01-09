@@ -18,3 +18,5 @@ The method to use to determine a packets direction
 The local networks in CIDR format IPv4 and IPv6 supported
 ### debug
 Debug level 0-3
+
+Refer to each plugin for plugin specific configuration.
