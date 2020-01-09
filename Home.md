@@ -25,4 +25,4 @@ Libtrace bigdata comes with a range of pre-built input plugins, filtering plugin
 [Creating Plugins](https://github.com/jacobvw/libtrace-bigdata/wiki/Creating-Plugins)  
 [Available Events](https://github.com/jacobvw/libtrace-bigdata/wiki/Events)   
 
-[Tutorial](https://github.com/jacobvw/libtrace-bigdata/wiki/Tutorial---Create-a-plugin-to-count-the-number-of-packets-observed-every-x-seconds) Count the number of packets observed every X seconds
+[Tutorial 1](https://github.com/jacobvw/libtrace-bigdata/wiki/Tutorial---Create-a-plugin-to-count-the-number-of-packets-observed-every-x-seconds) - Count the number of packets observed every X seconds
