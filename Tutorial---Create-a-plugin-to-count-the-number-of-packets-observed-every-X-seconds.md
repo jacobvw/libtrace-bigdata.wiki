@@ -11,7 +11,10 @@ Now that our development environment is setup its time to create the plugin sour
 module_MODULENAME.cc (source file)   
 module_MODULENAME.h (header file)  
 
-Now go ahead and create the source and header files within the lib directory.
+Now go ahead and create the source and header files within the lib directory for this tutorial they will be named:   
+
+module_observed_packets.cc   
+module_observed_packets.h
 
 ### Step 3
 
