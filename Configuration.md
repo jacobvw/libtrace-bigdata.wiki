@@ -1,4 +1,6 @@
-A full configuration file is provided inside the example directory [here](https://github.com/jacobvw/libtrace-bigdata/blob/master/examples/config.yaml)
+A full configuration file is provided inside the example directory [here](https://github.com/jacobvw/libtrace-bigdata/blob/master/examples/config.yaml).
+
+Note: Refer to each plugin for plugin specific configuration.
 
 ## Configuration
 ### hostname
@@ -18,5 +20,3 @@ The method to use to determine a packets direction
 The local networks in CIDR format IPv4 and IPv6 supported
 ### debug
 Debug level 0-3
-
-Refer to each plugin for plugin specific configuration.
