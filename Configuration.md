@@ -19,4 +19,4 @@ The method to use to determine a packets direction
 ### local_networks
 The local networks in CIDR format IPv4 and IPv6 supported
 ### debug
-Debug level 0-3
+Debug level 0-3 to standard error
