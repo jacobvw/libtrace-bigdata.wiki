@@ -7,7 +7,7 @@ TODO
 ## Building from source
 Required software:
 * [Libtrace](https://github.com/LibtraceTeam/libtrace) 4.0.1 or greater
-* [Libprotoident](https://github.com/wanduow/libprotoident) 2.0.15 or greater
+* [Libprotoident](https://github.com/wanduow/libprotoident) 2.0.15 or greater (develop branch)
 * [Libflowmanager](https://github.com/wanduow/libflowmanager) 3.0.0 or greater
 * [LibYAML](https://github.com/yaml/libyaml)
 * [Libcurl](https://curl.haxx.se/libcurl/)
