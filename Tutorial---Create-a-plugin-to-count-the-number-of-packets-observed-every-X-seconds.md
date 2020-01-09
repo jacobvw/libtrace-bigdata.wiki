@@ -29,7 +29,7 @@ reporting thread event:
 * stopping event - We will use this event to free up the storage allocated from the reporter starting event.
 
 ### Step 4 - building the source code
-The full source code for the plugin is below (source and header files). 
+The full source code for the plugin is below (source and header files). You can see we have created functions for each of the events outlined in step 3 and these functions are registered to each event in the "module_observed_packets_init" function which is called by the setup thread when the application starts.
 
 ### module_observed_packets.cc
 ```
