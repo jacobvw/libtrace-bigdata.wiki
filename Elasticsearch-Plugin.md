@@ -4,6 +4,8 @@ By default the results will be batched and sent in groups off 200. This can be c
 
 If the Elasticsearch instance is offline results will be temporarily written to a log file at /tmp/libtrace-bigdata.elasticsearch. Once back online the application will execute the backlog of results against Elasticsearch.
 
+Elasticsearch index mappings can be found for each input plugin [here](https://github.com/jacobvw/libtrace-bigdata/blob/master/extras/elasticsearch_mappings)
+
 ## Configuration example
 ```
   elasticsearch:
