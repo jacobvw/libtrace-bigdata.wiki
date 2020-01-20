@@ -11,8 +11,10 @@ The Flow statistics plugin exports flow information for each protocol defined in
 * destination_ip - destination ip address for the flow.
 * src_port - source port for the flow.
 * dst_port - destination port for the flow.
-* in_bytes - total number of inbound bytes seen for the flow.
-* out_bytes - total number of outbound bytes seen for the flow.
+* in_bytes - number of inbound bytes seen since the last report.
+* out_bytes - number of outbound bytes seen since the last report.
+* in_bytes_total - total number of inbound bytes seen for the flow.
+* out_bytes_total - total number of outbound bytes seen for the flow.
 
 ## Configuration Example
 ```
