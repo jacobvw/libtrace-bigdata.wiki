@@ -10,7 +10,7 @@ The protocol statistics plugin measures the number of bytes, packets and unique 
 * count_isrc_ips - Number of unique internal source IPs seen
 * count_idst_ips - Number of unique internal destination IPs seen
 * count_flows - Number of active flows
-* internal - The time period in seconds for capture 
+* interval - The time period in seconds for capture 
 
 Refer to [Libprotoident](https://github.com/wanduow/libprotoident/wiki) for a list of supported protocols.
 
