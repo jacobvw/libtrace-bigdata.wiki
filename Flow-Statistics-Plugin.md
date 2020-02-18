@@ -34,6 +34,10 @@ The Flow statistics plugin exports flow information for each protocol defined in
     # for category names.
     protocol_categories:
       - Remote_Access
+    # export tls related fields on tls flows. These include the ja3_md5 hash for
+    # the client/server hello messages and the hostname requested in the client
+    # hello.
+    export_tls: 1
 ```
 ## Example Results
 The following shows an example series of results generated if the flow statistics plugin is set to monitor the SSH protocol and a single SSH flow is seen.
