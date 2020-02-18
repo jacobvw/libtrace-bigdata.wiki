@@ -16,7 +16,8 @@ Libtrace bigdata comes with a range of pre-built input plugins, filtering plugin
 [BGP](https://github.com/jacobvw/libtrace-bigdata/wiki/bgp-plugin)   
 
  **Filter plugins**   
-[Maxmind](https://github.com/jacobvw/libtrace-bigdata/wiki/Maxmind-Plugin)  
+[Maxmind](https://github.com/jacobvw/libtrace-bigdata/wiki/Maxmind-Plugin)   
+[JA3](https://github.com/jacobvw/libtrace-bigdata/wiki/JA3-Plugin)   
 
 **Output plugins**  
 [InfluxDB](https://github.com/jacobvw/libtrace-bigdata/wiki/InfluxDB-Plugin)  
