@@ -15,6 +15,23 @@ The Flow statistics plugin exports flow information for each protocol defined in
 * out_bytes - number of outbound bytes seen since the last report.
 * in_bytes_total - total number of inbound bytes seen for the flow.
 * out_bytes_total - total number of outbound bytes seen for the flow.
+* tls {   
+    version - the tls version used.   
+    version_text - the tls version text.   
+    cipher - the tls cipher used.   
+    cipher_text - the tls cipher text.   
+    handshake_complete - Did all handshake packets get processed.   
+    handshake_finished - Is the TLS handshake finished / Application data has been seen.   
+    client {   
+      ja3 - the ja3 md5 hash for the client hello.
+      supported_ciphers [String list of the client supported ciphers.]   
+      certificates [Any certificates sent by the client]
+    }   
+    server }   
+      ja3 - the ja3 md5 hash for the server hello.   
+      certificates [Any certificates send by the server]
+    }   
+  }   
 
 ## Configuration Example
 ```
