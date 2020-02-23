@@ -4,8 +4,12 @@ The HTTP plugin captures the HTTP request/response packets and exports the follo
 * destination_ip
 * request_method
 * request_path
-* request_HEADERNAME (each request header is prepended with request followed by the header name)
-* response_HEADERNAME (each response header is prepended with response followed by the header name)
+* request_headers {   
+    HEADER_NAME: HEADER_VALUE   
+  }
+* response_headers {   
+    HEADER_NAME: HEADER_VALUE   
+  }
 
 ## Configuration Example:
 ```
