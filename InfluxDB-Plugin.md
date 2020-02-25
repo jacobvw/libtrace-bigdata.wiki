@@ -20,6 +20,22 @@ If the InfluxDB instance is offline results will be temporarily written to a log
     batch_results: 0
     # If batching results, how many to send at a time
     batch_count: 200
+    # The retention policy for data stored in influxDB (How long to store
+    # data within each influxDB table before purging it).
+    # Note: use INF to never purge any data.
+    # Available units:
+    # ns        nanoseconds
+    # u or µ    microseconds
+    # ms        milliseconds
+    # s         seconds
+    # m         minutes
+    # h         hours
+    # d         days
+    # w         weeks
+    # format: int_literal duration_unit. e.g. 30d
+    retention: inf
+    # How many independent copies are stored in the cluster
+    replication: 1
 ```
 
 ## Configuration options
@@ -49,3 +65,9 @@ Whether to sent results to InfluxDB in batches.
 
 ### batch_count
 If batch results are enabled how many results to send at a time.
+
+### retention
+How long to keep the results inside influxDB before purging.
+
+### replication
+How many independent copies are stored in the cluster.
