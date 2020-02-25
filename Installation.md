@@ -11,6 +11,7 @@ Required software:
 * [Libflowmanager](https://github.com/wanduow/libflowmanager) 3.0.0 or greater
 * [LibYAML](https://github.com/yaml/libyaml)
 * [Libcurl](https://curl.haxx.se/libcurl/)
+* [OpenSSL](https://github.com/openssl/openssl)
 
 Optional software:
 * [Librdkafka](https://github.com/edenhill/librdkafka) (For Kafka output plugin)
