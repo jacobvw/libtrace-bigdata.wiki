@@ -1,5 +1,6 @@
 The HTTP plugin captures the HTTP request/response packets and exports the following fields from the HTTP response packet.
 
+* flow_id
 * source_ip
 * destination_ip
 * request_method
@@ -7,6 +8,7 @@ The HTTP plugin captures the HTTP request/response packets and exports the follo
 * request_headers {   
     HEADER_NAME: HEADER_VALUE   
   }
+* response_code
 * response_headers {   
     HEADER_NAME: HEADER_VALUE   
   }
