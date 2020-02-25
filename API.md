@@ -1,6 +1,7 @@
 Refer to the header files for each API
 
 [Libtrace API](https://research.wand.net.nz/software/libtrace-docs/html/libtrace_8h.html)   
+Libtrace bigdata is a libtrace program so libtrace API functions can be used.
 
 [Callback API](https://github.com/jacobvw/libtrace-bigdata/blob/master/lib/bigdata_callbacks.h)   
 API used to subscribe to any required events. More about events can be found [here](https://github.com/jacobvw/libtrace-bigdata/wiki/Events)
