@@ -8,7 +8,8 @@ Every result generated creates a field containing the hostname. This can be used
 ### interface
 The interface to use to read packets from. This can be any URI supported by libtrace. More information on libtrace URIs can be found at https://github.com/LibtraceTeam/libtrace/wiki/Supported-Trace-Formats
 ### threads
-The number of packet processing threads to use. Note: 
+The number of packet processing threads to use.   
+Note: If increasing to more than 1 refer to enable_bidirectional_hasher.
 ### enable_bidirectional_hasher
 If the number of packet processing threads is greater than 1 and the capturing interface does NOT support assigning packets belonging to the same flow to the same thread then this MUST be enabled. If only 1 packet processing thread is used keep this option disabled.
 ### direction method
