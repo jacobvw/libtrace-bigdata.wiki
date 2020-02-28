@@ -1,15 +1,45 @@
 The maxmind filter plugin inserts geographic information for each IP address found within a generated result. The plugin is capable of adding the coordinates (latitude and longitude), the geohash code, the city name and country name.
 
 ## Generated fields
-The name of the fields generate depends on the name of the IP fields found within each result. 
+If the following structure is found
+```
+{
+	"source": {
+		"ip": "yyy.yyy.yyy.yyy",
+		"port": 48220
+	},
+	"destination": {
+		"ip": "xxx.xxx.xxx.xxx",
+		"port": 10050
+	}
+]
+```
 
-E.g. If a single IP address is found with the name "source_ip" each generated result name will prepend itself with "source_ip".
-
-source_ip_longitude   
-source_ip_latitude   
-source_ip_geohash   
-source_ip_city   
-source_ip_country   
+the maxmind plugin will insert the geographic information and it will become
+```
+{
+	"source": {
+		"ip": "yyy.yyy.yyy.yyy",
+		"port": 48220,
+		"ip_longitude": 174.767900,
+		"ip_latitude": -36.850600,
+		"ip_geohash": "rckq2g",
+		"ip_geohash_value": 1,
+		"ip_city": "Auckland",
+		"ip_country": "New Zealand"
+	},
+	"destination": {
+		"ip": "xxx.xxx.xxx.xxx",
+		"port": 10050,
+		"ip_longitude": 174.767900,
+		"ip_latitude": -36.850600,
+		"ip_geohash": "rckq2g",
+		"ip_geohash_value": 1,
+		"ip_city": "Auckland",
+		"ip_country": "New Zealand"
+	}
+}
+```
 
 ## Configuration example:
 ```
