@@ -13,6 +13,7 @@ The HTTP plugin captures the HTTP request/response packets and exports the follo
       "request": {
         "method": "POST",
         "path": "/v1.php",
+        # ALL HEADERS CONTAINED IN THE REQUEST WILL BE WITHIN HEADERS
         "headers": {
           "Host": "host10.api.somedomain.com",
           "Connection": "close",
@@ -25,6 +26,7 @@ The HTTP plugin captures the HTTP request/response packets and exports the follo
       },
       "response": {
         "code": 200,
+        # ALL HEADERS CONTAINED IN THE RESPONSE WILL BE WITHIN HEADERS
         "headers": {
           "Date": "Fri, 28 Feb 2020 01:31:35 GMT",
           "Server": "Apache/2.4.25 (Debian)",
