@@ -1,17 +1,45 @@
 The HTTP plugin captures the HTTP request/response packets and exports the following fields from the HTTP response packet.
 
-* flow_id
-* source_ip
-* destination_ip
-* request_method
-* request_path
-* request_headers {   
-    HEADER_NAME: HEADER_VALUE   
+```
+{
+    "flow_id": 10820,
+    "source": {
+      "ip": "xxx.xxx.xxx.xxx",
+    },
+    "destination": {
+      "ip": "xxx.xxx.xxx.xxx",
+    },
+    "http": {
+      "request": {
+        "method": "POST",
+        "path": "/v1.php",
+        "headers": {
+          "Host": "host10.api.somedomain.com",
+          "Connection": "close",
+          "Accept-Encoding": "gzip, deflate",
+          "Accept": "*/*",
+          "SOAPAction": "\"http://api.somedomain.com/v1.php\"",
+          "Content-Type": "text/xml; charset=utf-8",
+          "Content-Length": "668"
+        }
+      },
+      "response": {
+        "code": 200,
+        "headers": {
+          "Date": "Fri, 28 Feb 2020 01:31:35 GMT",
+          "Server": "Apache/2.4.25 (Debian)",
+          "Vary": "Accept-Encoding",
+          "Content-Encoding": "gzip",
+          "Content-Length": "519",
+          "Connection": "close",
+          "Content-Type": "text/xml; charset=utf-8"
+        }
+      }
+    },
+    "module": "http",
+    "timestamp": 1582853495000
   }
-* response_code
-* response_headers {   
-    HEADER_NAME: HEADER_VALUE   
-  }
+```
 
 ## Configuration Example:
 ```
