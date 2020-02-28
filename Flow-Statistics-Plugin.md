@@ -82,17 +82,60 @@ The Flow statistics plugin exports flow information for each protocol defined in
     # hello.
     export_tls: 1
 ```
-## Example Results
-The following shows an example series of results generated if the flow statistics plugin is set to monitor the SSH protocol and a single SSH flow is seen.
-When the flow starts a result is generated with the "flow_start" type such as:
+## Example Result
 ```
-flow_statistics,capture_application=libtrace-bigdata,protocol=SSH,category=Remote_Access flow_id=21588i,type="flow_start",start_ts=1573504065.512558,duration=0.208251,ttfb=0.112,source_ip="xxx.xxx.xxx.xxx",destination_ip="yyy.yyy.yyy.yyy",src_port=38788i,dst_port=22i,in_bytes=0i,out_bytes=41i
-```
-At periodic intervals as defined by "output_interval" in the plugin configuration a "flow_interval" result will be generated such as:
-````
-flow_statistics,capture_application=libtrace-bigdata,protocol=SSH,category=Remote_Access flow_id=21585i,type="flow_interval",start_ts=1573504065.512558,duration=60.1943590641,ttfb=0.112,source_ip="xxx.xxx.xxx.xxx",destination_ip="yyy.yyy.yyy.yyy",src_port=38788i,dst_port=22i,in_bytes=663i,out_bytes=1121i
-````
-And finally when the flow ends a "flow_end" result will be generated:
-```
-flow_statistics,capture_application=libtrace-bigdata,protocol=SSH,category=Remote_Access flow_id=21585i,type="flow_end",start_ts=1573504065.512558,duration=65.110224,ttfb=0.112,end_ts=1573504130.62,source_ip="xxx.xxx.xxx.xxx",destination_ip="yyy.yyy.yyy.yyy",src_port=38788i,dst_port=22i,in_bytes=1375i,out_bytes=2293i
+{
+	"source": {
+		"ip": "121.99.240.7",
+		"port": 50276
+	},
+	"destination": {
+		"ip": "221.121.135.114",
+		"port": 10050
+	},
+	"flow": {
+		"id": 6137,
+		"protocol": "SSL/TLS",
+		"category": "Encryption",
+		"type": "flow_start",
+		"start_ts": 1582855141000,
+		"duration": 0.045701,
+		"ttfb": 0.045701,
+		"in_bytes": 63,
+		"out_bytes": 326,
+		"in_bytes_total": 63,
+		"out_bytes_total": 326
+	},
+	"tls": {
+		"version": 771,
+		"version_text": "TLS 1.2",
+		"cipher": 140,
+		"cipher_text": "TLS_PSK_WITH_AES_128_CBC_SHA",
+		"handshake_complete": true,
+		"handshake_finished": false,
+		"client": {
+			"ja3": "5d0b92c735f2b88891fba74c386118ce",
+			"supported_ciphers": [
+				"TLS_AES_256_GCM_SHA384",
+				"TLS_CHACHA20_POLY1305_SHA256",
+				"TLS_AES_128_GCM_SHA256",
+				"TLS_ECDHE_PSK_WITH_AES_128_CBC_SHA256",
+				"UNKNOWN",
+				"TLS_PSK_WITH_AES_128_GCM_SHA256",
+				"TLS_PSK_WITH_AES_128_CCM_8",
+				"TLS_PSK_WITH_AES_128_CCM",
+				"TLS_PSK_WITH_AES_128_CBC_SHA256",
+				"TLS_PSK_WITH_AES_128_CBC_SHA",
+				"TLS_EMPTY_RENEGOTIATION_INFO_SCSV"
+			],
+			"certificates": []
+		},
+		"server": {
+			"ja3s": "3b89a26c33d3f6fa36c0496007883b7e",
+			"certificates": []
+		}
+	},
+	"module": "flow_statistics",
+	"timestamp": 1582855141000
+}
 ```
