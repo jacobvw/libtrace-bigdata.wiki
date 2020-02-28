@@ -1,36 +1,43 @@
 The DNS plugin captures the DNS request/response packets and exports the following fields from the DNS response packet:
-* source_ip - source IP from the original request packet
-* destination_ip - destination IP from the original request packet
-* protocol - Protocol for the packet, i.e. TCP or UDP
-* ethertype - Ethertype for the packet, i.e. IPv4 or IPv6
-* question_count - number of questions asked
-* answer_count - Number of answer records returned
-* nameserver_count - Number of nameserver/authority records returned
-* additional_count - Number of additional records returned
-* rtt - time between the DNS request and response packet
-* authoritive_result - Is the result authoritive
-* truncated_result - Is the result truncated
-* recursion_desired - Is recursion desired
-* recursion_available - Is recursive available
-* response_code
-* opcode 
-* questions [
-  * question
-  * type   
-  ]
-* answers [
-  * answer
-  * type  
-  ]
-* nameservers [
-  * nameserver
-  * type   
-  ]
-* additional [
-  * additional
-  * type   
-  ]
 
+```
+{
+	"flow_id": 2384,
+	"source": {
+		"ip": "xxx.xxx.xxx.xxx"
+	},
+	"destination": {
+		"ip": "xxx.xxx.xxx.xxx"
+	},
+	"protocol": "udp",
+	"ethertype": "ipv4",
+	"dns": {
+		"question_count": 1,
+		"answer_count": 0,
+		"nameserver_count": 1,
+		"additional_count": 0,
+		"authoritive_result": "false",
+		"truncated_result": "false",
+		"recursion_desired": "true",
+		"recursion_available": "true",
+		"response_code": "0",
+		"opcode": "0",
+		"rtt": 0.003551,
+		"questions": [{
+			"question": "google.com.",
+			"type": "A"
+		}],
+		"answers": [{
+			"answer": "216.58.200.110",
+			"type": "A"
+		}],
+		"nameservers": [],
+		"additionals": []
+	},
+	"module": "dns",
+	"timestamp": 1582853006000
+}
+```
 ## Configuration Example:  
 ```
 dns:
