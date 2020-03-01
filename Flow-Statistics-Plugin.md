@@ -104,36 +104,36 @@ The Flow statistics plugin exports flow information for each protocol defined in
 		"in_bytes": 63,
 		"out_bytes": 326,
 		"in_bytes_total": 63,
-		"out_bytes_total": 326
-	},
-	"tls": {
-		"version": 771,
-		"version_text": "TLS 1.2",
-		"cipher": 140,
-		"cipher_text": "TLS_PSK_WITH_AES_128_CBC_SHA",
-		"handshake_complete": true,
-		"handshake_finished": false,
-		"client": {
-			"ja3": "5d0b92c735f2b88891fba74c386118ce",
-			"supported_ciphers": [
-				"TLS_AES_256_GCM_SHA384",
-				"TLS_CHACHA20_POLY1305_SHA256",
-				"TLS_AES_128_GCM_SHA256",
-				"TLS_ECDHE_PSK_WITH_AES_128_CBC_SHA256",
-				"UNKNOWN",
-				"TLS_PSK_WITH_AES_128_GCM_SHA256",
-				"TLS_PSK_WITH_AES_128_CCM_8",
-				"TLS_PSK_WITH_AES_128_CCM",
-				"TLS_PSK_WITH_AES_128_CBC_SHA256",
-				"TLS_PSK_WITH_AES_128_CBC_SHA",
-				"TLS_EMPTY_RENEGOTIATION_INFO_SCSV"
-			],
-			"certificates": []
+		"out_bytes_total": 326,
+		"tls": {
+			"version": 771,
+			"version_text": "TLS 1.2",
+			"cipher": 140,
+			"cipher_text": "TLS_PSK_WITH_AES_128_CBC_SHA",
+			"handshake_complete": true,
+			"handshake_finished": false,
+			"client": {
+				"ja3": "5d0b92c735f2b88891fba74c386118ce",
+				"supported_ciphers": [
+					"TLS_AES_256_GCM_SHA384",
+					"TLS_CHACHA20_POLY1305_SHA256",
+					"TLS_AES_128_GCM_SHA256",
+					"TLS_ECDHE_PSK_WITH_AES_128_CBC_SHA256",
+					"UNKNOWN",
+					"TLS_PSK_WITH_AES_128_GCM_SHA256",
+					"TLS_PSK_WITH_AES_128_CCM_8",
+					"TLS_PSK_WITH_AES_128_CCM",
+					"TLS_PSK_WITH_AES_128_CBC_SHA256",
+					"TLS_PSK_WITH_AES_128_CBC_SHA",
+					"TLS_EMPTY_RENEGOTIATION_INFO_SCSV"
+				],
+				"certificates": []
+			},
+			"server": {
+				"ja3s": "3b89a26c33d3f6fa36c0496007883b7e",
+				"certificates": []
+			}
 		},
-		"server": {
-			"ja3s": "3b89a26c33d3f6fa36c0496007883b7e",
-			"certificates": []
-		}
 	},
 	"module": "flow_statistics",
 	"timestamp": 1582855141000
