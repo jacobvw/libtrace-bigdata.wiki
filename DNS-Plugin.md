@@ -7,7 +7,7 @@ The DNS plugin captures the DNS request/response packets and exports the followi
 		"ip": "xxx.xxx.xxx.xxx"
 	},
 	"destination": {
-		"ip": "xxx.xxx.xxx.xxx"
+		"ip": "yyy.yyy.yyy.yyy"
 	},
 	"protocol": "udp",
 	"ethertype": "ipv4",
