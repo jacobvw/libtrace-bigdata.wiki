@@ -7,7 +7,7 @@ The HTTP plugin captures the HTTP request/response packets and exports the follo
       "ip": "xxx.xxx.xxx.xxx",
     },
     "destination": {
-      "ip": "xxx.xxx.xxx.xxx",
+      "ip": "yyy.yyy.yyy.yyy",
     },
     "http": {
       "request": {
