@@ -86,11 +86,11 @@ The Flow statistics plugin exports flow information for each protocol defined in
 ```
 {
 	"source": {
-		"ip": "121.99.240.7",
+		"ip": "xxx.xxx.xxx.xxx",
 		"port": 50276
 	},
 	"destination": {
-		"ip": "221.121.135.114",
+		"ip": "yyy.yyy.yyy.yyy",
 		"port": 10050
 	},
 	"flow": {
