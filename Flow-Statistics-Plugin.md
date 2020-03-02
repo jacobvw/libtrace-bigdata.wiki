@@ -5,7 +5,7 @@ The Flow statistics plugin exports flow information for each protocol defined in
 * type - (flow_start, flow_interval or flow_end)
 * start_ts - The starting timestamp for the flow.
 * duration - The current duration of the flow.
-* ttfb - The time taken to receive the first byte.
+* ttfb - The time taken to receive the first byte of payload data.
 * end_ts - The ending timestamp for the flow (only for flow_end type).
 * source_ip - source ip address for the flow.
 * destination_ip - destination ip address for the flow.
